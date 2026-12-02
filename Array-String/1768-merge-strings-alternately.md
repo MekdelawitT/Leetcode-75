@@ -23,6 +23,8 @@ class Solution(object):
 
 **Proof:**  
 
+<img width="684" height="541" alt="image" src="https://github.com/user-attachments/assets/c01a5cf6-825e-4daf-837b-b7a56c5308c9" />
+
 ## 1. Problem in my own words.
 
 Given two strings, return a merged string by adding the letters alternatively. If one string is longer the other add the remaining letters onto the end of the merged string.
