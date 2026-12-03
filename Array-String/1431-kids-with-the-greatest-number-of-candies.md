@@ -1,7 +1,6 @@
-# 1431. Kids With the Greatest Number of Candies
+# 1431. Kids With the Greatest Number of Candies Easy Array / String
 
-**Difficulty:** Easy  
-**Topics:** Array / String
+
 
 ## Accepted code (language: Python 3)
 
