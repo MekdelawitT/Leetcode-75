@@ -1,4 +1,5 @@
-# 1071. Greatest Common Divisor of Strings
+# 1071. Greatest Common Divisor of Strings Easy Array/strings
+
 
 ## Accepted code (language: Python 3)
 
