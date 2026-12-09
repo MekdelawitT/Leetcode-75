@@ -83,7 +83,9 @@ Space: O(1) -  I only used a few variables: rsum and lsum.
 
 ## 6. Edge cases.
 
-If lsum is equal to rsum, the function should stop and return the current index.
+Since there are no elements to the left of the first element, the lsum shall be initialized to 0. 
+
+The current element should be subtracted from rsum before comparing the two variables. this allows the final element to have rsum of 0.
 
 ## 7. Attempts and mistakes
 
