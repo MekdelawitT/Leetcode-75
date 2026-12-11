@@ -106,7 +106,9 @@ Space: O(1) - The answer array requires O(n) space, but it is the output array. 
 
 6. Edge cases. 
 
-The first element doesnot have a prefix product and the last element doesnot have a suffix product. Due to that, while iterating through the array i started from the second index. 
+If the array contains only two elements, each element will be multiplied by the other one. 
+
+Negative numbers need no special handling. 
 
 7. Attempts and mistakes 
 
