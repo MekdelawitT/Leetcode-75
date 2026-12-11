@@ -100,9 +100,9 @@ Space: O(1): I didnt create an additional variable, i just modified the flower b
 
 ### 6. Edge cases.
 
-If n becomes 0 before the loop finishes, it means we have already planted the required amount so we should break the loop.  
+If n is 0, it means there is nothing to plant, so I break the loop early and return True 
 
-We should check whether the element is the first element or the last element since it wont have a previous and next element respectively. 
+If the flowerbed cannot accept n number of flowers, The solution will return False  
 
 ### 7. Attempts and mistakes
 
