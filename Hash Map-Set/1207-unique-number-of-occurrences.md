@@ -43,7 +43,7 @@ I used a hash map and stored all the elements as the keys and their frequencies 
 
 ### 3. Step-by-step approach
 
-1. Change an empty dictionary dic.
+1. Create an empty dictionary dic.
 2. Iterate through the array and check if the current element doesnot exist as a key in dic. If so, set the current element as a key and give it a value of 0
 3. increment the value of the value of the current element in dic by 1
 4. create a set s and store the dictionary dic values by converting them to set
