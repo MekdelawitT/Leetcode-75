@@ -99,7 +99,7 @@ Space: O(n) -  the list stores all the words- takes a space less than O(n). The 
 
 6. Edge cases.
 
-The second while loop may go out of bounds, so I kept checking i\<len(s) before accessing the string.
+If a string contains leading or trailing spaces or multiple spaces, the solution will ignore them. It will only append non-space characters. 
 
 7. Attempts and mistakes
 
