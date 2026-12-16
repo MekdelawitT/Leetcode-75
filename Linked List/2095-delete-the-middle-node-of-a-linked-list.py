@@ -1,3 +1,4 @@
+
 class Solution(object):
     def deleteMiddle(self, head):
         """
@@ -8,13 +9,12 @@ class Solution(object):
         current=head
         count=head
         prev=dummy
-        while count.next and count.next.next:
+        while count and count.next:
             prev=current
             current=current.next
             count=count.next.next
-        if not count.next:
-            prev.next=current.next
-            return dummy.next
-        prev.next.next=current.next.next
+        
+        prev.next=current.next
         return dummy.next
+        
        
