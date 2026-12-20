@@ -40,6 +40,8 @@ class Solution(object):
 ```
 
 Proof:
+<img width="649" height="373" alt="image" src="https://github.com/user-attachments/assets/6ecf58a7-5a0f-4057-8935-0afc4d3307af" />
+
 
 ## 1. Problem in my own words.
 
