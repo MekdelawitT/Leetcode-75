@@ -90,7 +90,7 @@ Return dummy.next
 
 Time: O(n) - I iterated through half of the linked list, which takes O(n/2). The overall complexity becomes O(n).
 
-Space: O(n) - I only created a few variables – prev, current and count. Creating a dummy node also takes a constant time.
+Space: O(1) - I only created a few variables – prev, current and count. Creating a dummy node also takes a constant time.
 
 ## 6. Edge cases.
 
