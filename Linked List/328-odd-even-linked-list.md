@@ -46,7 +46,8 @@ Given a linked list, group all nodes at odd indices together, followed by nodes 
 
 ## 2. Key idea/pattern.
 
-If the linked list has at most 2 elements return it as it is. Otherwise, create a current variable and make it point to the head and another variable x that points to the next node after head. Then while current.next and current.next.next exist, save current.next in nex. Make current.next point to current.next.next, which connects the current odd-positioned node to the next odd-positioned node. Then make nex.next point to the node after that odd-positioned node. The main idea is to connect the odd-positioned nodes together and keep connecting the even-positioned nodes together. At the end, connect the last odd-positioned node to the first even-positioned node.
+I created a current variable and made it point to head. I also created x to keep the first even node. The main idea is to connect the odd nodes together and keep connecting the even nodes together. 
+Before changing current.next, I saved it in nex. Then I made current.next point to the next odd node and nex.next point to the next even node. At the end, I connected the last odd node to the first even node using x. 
 
 ## 3. Step-by-step approach.
 
