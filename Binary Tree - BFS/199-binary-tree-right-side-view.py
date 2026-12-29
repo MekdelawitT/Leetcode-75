@@ -1,20 +1,22 @@
+from collections import deque
 class Solution(object):
     def rightSideView(self, root):
         """
         :type root: Optional[TreeNode]
         :rtype: List[int]
         """
-        
         ans=[]
-        self.max=0
-        def rsv(root,count):
-            if root:
-                if count>=self.max:
-                    ans.append(root.val)
-                    self.max+=1
-
-                rsv(root.right,count+1)
-                rsv(root.left,count+1)
-        
-        rsv(root,0)
+        if not root:
+            return ans
+        q=deque()
+        q.append(root)
+        while q:
+            for i in range(len(q)):
+                current=q.popleft()
+                if i==0:
+                    ans.append(current.val)
+                if current.right:
+                    q.append(current.right)
+                if current.left:
+                    q.append(current.left)
         return ans
