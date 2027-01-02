@@ -28,7 +28,8 @@ class Solution(object):
 
 ## Proof:
 
-![Uploading image.png…]()
+<img width="677" height="368" alt="image" src="https://github.com/user-attachments/assets/b112e8dd-3eba-44aa-983f-89acfac7b913" />
+
 
 
 ### 1. Problem in my own words.
