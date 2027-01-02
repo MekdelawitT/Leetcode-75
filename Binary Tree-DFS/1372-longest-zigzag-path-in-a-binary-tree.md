@@ -38,11 +38,7 @@ Given a binary tree, return the length of the longest ZigZag path. A zigzag path
 
 ### 2. Key idea/pattern.
 
-I created a self.max variable to store the length of the longest ZigZag path. Then I used a recursive function which took as inputs a node, a direction (left or right) and a count.
-
-As long as the node is not None, I first checked whether the direction was left. For this case, I made two function calls – one for the left child (with direction changed to right and count increased by 1) and another for the right child (with direction changed to left and count reset to 1 to begin a new ZigZag path).
-
-I did the same when the direction is right but in the opposite direction. Finally, if the node was None and self.max was smaller than count-1, I re-assigned self.max to be count-1.
+Since a ZigZag path can start from any node, at each node I can either continue the previous ZigZag path or start a new one. If I move in the opposite direction, I can continue the previous path. Otherwise, I have to start a new path. So I used a recursive function and passed the direction and the length of the path as parameters.
 
 ### 3. Step-by-step approach.
 
