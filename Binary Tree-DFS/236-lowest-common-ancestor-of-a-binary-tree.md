@@ -42,7 +42,8 @@ class Solution(object):
 
 ## Proof:
 
-![Uploading image.png…]()
+<img width="662" height="373" alt="image" src="https://github.com/user-attachments/assets/26e50ee3-dcf5-4ca7-b701-1a3f17fb82ca" />
+
 
 
 ### 1. Problem in my own words.
@@ -51,9 +52,9 @@ Given a binary tree and two nodes p and q, return the lowest common ancestor of 
 
 ### 2. Key idea/pattern.
 
-I created a stack to store the ancestors of the nodes, a self.find variable to count how many of the two nodes I have encountered and a self.ans variable to store the lowest common ancestor.
+I created a stack to store the ancestors of the nodes, a self.find variable to count how many of the two nodes I have encountered and a self.ans variable to store the lowest common ancestor. 
 
-Then I used a recursive function and as long as the node is not None, I checked if the node has a left or right node and if self.find is equal to 0. If so, I appended the node to the stack and changed the value of added to True. I then checked if the current node is equal to either p or q. If so, I incremented self.find by 1. Once I encountered one of the nodes, I stopped adding nodes to the stack. If self.find is equal to 2, I assigned the last node in the stack to self.ans and returned True.
+Then if I finished visiting the subtree of a particular ancestor without encountering the second node, it means that node cannot be their common ancestor. So I can simply pop it from the stack. This way, when I encounter the second node it means the last element in the stack will be their lowest common ancestor. 
 
 ### 3. Step-by-step approach.
 
