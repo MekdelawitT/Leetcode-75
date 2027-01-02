@@ -33,7 +33,8 @@ class Solution(object):
 
 ## Proof:
 
-![Uploading image.png…]()
+<img width="664" height="368" alt="image" src="https://github.com/user-attachments/assets/22a6b2a8-9d71-4441-8a22-90e7b586d32d" />
+
 
 
 ### 1. Problem in my own words.
@@ -42,9 +43,7 @@ Given two lists spells and potions and a value success, return the number of pot
 
 ### 2. Key idea/pattern.
 
-I first sorted potions. I then iterated through spells and for each spell I initialized l and r to 0 and the length of potions respectively. As long as l is less than r, I checked if the product of the middle element of potions and the current spell is greater than or equal to success. If so, I assigned mid to r. Otherwise I assigned mid+1 to l.
-
-After the while loop, I subtracted l from the length of potions and assigned the value to pairs[i].
+I first sorted potions. This way, if the product of a particular potion and a spell is greater than or equal to success, all the potions after it will also satisfy the condition. So I only need to find the first potion that satisfies the condition.  I did that using binary search.
 
 ### 3. Step-by-step approach.
 
