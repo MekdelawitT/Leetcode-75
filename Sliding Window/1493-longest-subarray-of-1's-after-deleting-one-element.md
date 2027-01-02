@@ -66,7 +66,7 @@ Given an array including 0's or 1's, return the maximum number of consecutive 1'
 
 ## 2. Key idea/pattern.
 
-I used a variable-size sliding window. I started from the left side, and used two pointers, l and r, for the left side and right side of the window. I also used a boolean variable d, to indicate whether I had already deleted one element or not. If there is a 0, the element that has to be deleted must be the zero. I kept incrementing r, if the next element is 1 or if its a 0 but d is True. Then if d is false and the next element is also 0, I decrease the window size by incrementing l until find a zero element on the left side. After finding a zero element I updated d to True, and continue the process.	  
+Since I have to delete exactly one element, I thought of finding the longest consecutive subarray containing at most one zero. So I used a variable size sliding window. Then I subtracted 1 from the length of the window since even if all the elements in the window are ones, I still have to delete one element.  
 
 ## 3. Step-by-step approach.
 
