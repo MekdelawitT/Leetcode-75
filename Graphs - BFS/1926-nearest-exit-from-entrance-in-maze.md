@@ -66,13 +66,7 @@ Given a maze and an entrance, return the minimum number of steps needed to reach
 
 ### 2. Key idea/pattern.
 
-I created a set to store the positions I visited and a queue and added the position of the entrance to both. I also created a variable count to count the number of steps taken.
-
-Then, as long as the queue is not empty, I iterated through a loop for the length of the queue. At each iteration, I popped the first element in the queue and checked if it is not the entrance and if it is either on the first or last row or column. If so, I returned count.
-
-Otherwise, I checked if i can move up, down, left or right from that position. If so, and if the position doesn't already exist in the set, I added it to the set and appended it to the queue.
-
-After the for loop, I incremented count by 1.
+Since I am asked to find the minimum number of steps needed to reach an exit, I thought of using BFS. Starting from the entrance, I first visit all the positions that are one step away, then those that are two steps away and so on. This way, the first exit I encounter will be the nearest exit. 
 
 ### 3. Step-by-step approach.
 
